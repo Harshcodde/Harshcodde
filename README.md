@@ -11,51 +11,70 @@
     <a href="https://harshcodde.itch.io/">
       <img src="https://img.shields.io/badge/itch.io-Storefront-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io Storefront" />
     </a>
+    <a href="https://harshcodde.itch.io/pixelsnap-studio">
+      <img src="https://img.shields.io/badge/PixelSnap%20Studio-Free%20Download-34D399?style=for-the-badge&logo=godotengine&logoColor=white" alt="PixelSnap Studio" />
+    </a>
     <a href="https://harshcodde.itch.io/meshprep-studio">
       <img src="https://img.shields.io/badge/MeshPrep%20Studio-Free%20Download-38BDF8?style=for-the-badge&logo=blender&logoColor=white" alt="MeshPrep Studio" />
     </a>
     <a href="https://harshcodde.itch.io/texpack-studio">
-      <img src="https://img.shields.io/badge/TexPack%20Studio-Free%20Download-8B5CF6?style=for-the-badge" alt="TexPack Studio" />
+      <img src="https://img.shields.io/badge/TexPack%20Studio-Free%20Download-8B5CF6?style=for-the-badge&logo=unrealengine&logoColor=white" alt="TexPack Studio" />
     </a>
   </p>
 </div>
 
 ---
 
-## Featured Free Windows Tools
+## Featured Free Windows Tools (The Harshcodde 3D Suite)
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
+      <a href="https://github.com/Harshcodde/pixelsnap-studio">
+        <img src="assets/pixelsnap_cover.png" alt="PixelSnap Studio" width="100%" />
+      </a>
+      <h3 align="center"><a href="https://github.com/Harshcodde/pixelsnap-studio">PixelSnap Studio</a></h3>
+      <p><strong>1-Click 3D → Pixel Art &amp; 2D Normal Maps</strong></p>
+      <ul>
+        <li>Turns <code>.blend</code>, <code>.fbx</code>, <code>.glb</code>, <code>.obj</code> (static or animated) into 128px pixel sprite sheets</li>
+        <li>Live <strong>Pixel Art / Flat Toon / HD-2D</strong> styles + Smart Adaptive palettes &amp; 1px outlines</li>
+        <li>Exports pixel-aligned <strong>2D Normal Maps</strong>, looping GIFs &amp; Godot <code>.tres</code></li>
+      </ul>
+      <p align="center">
+        <a href="https://harshcodde.itch.io/pixelsnap-studio"><strong>itch.io</strong></a> ·
+        <a href="https://github.com/Harshcodde/pixelsnap-studio/releases/tag/v1.0.0"><strong>Releases</strong></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://github.com/Harshcodde/meshprep-studio">
         <img src="assets/meshprep_cover.png" alt="MeshPrep Studio" width="100%" />
       </a>
       <h3 align="center"><a href="https://github.com/Harshcodde/meshprep-studio">MeshPrep Studio</a></h3>
-      <p><strong>1-Click Blender → Game-Ready 3D Batch Optimizer</strong></p>
+      <p><strong>1-Click Blender → Game-Ready Optimizer</strong></p>
       <ul>
-        <li>Drag &amp; drop <code>.blend</code>, <code>.fbx</code>, <code>.glb</code>, or <code>.obj</code> folders</li>
+        <li>Drag &amp; drop folders of <code>.blend</code>, <code>.fbx</code>, <code>.glb</code>, or <code>.obj</code> assets</li>
         <li>Presets for <strong>Roblox (10K cap)</strong>, <strong>Unity / Godot</strong>, and <strong>Marketplace Packs</strong></li>
-        <li>Fixes pivots, scale, normals, preserves animations &amp; bakes metallic-safe 2K/4K PBR PNGs</li>
+        <li>Fixes pivots, scale, normals, preserves animations &amp; bakes 2K/4K PBR PNGs</li>
       </ul>
       <p align="center">
-        <a href="https://harshcodde.itch.io/meshprep-studio"><strong>Download on itch.io</strong></a> ·
-        <a href="https://github.com/Harshcodde/meshprep-studio/releases/tag/v1.0.0"><strong>GitHub Releases</strong></a>
+        <a href="https://harshcodde.itch.io/meshprep-studio"><strong>itch.io</strong></a> ·
+        <a href="https://github.com/Harshcodde/meshprep-studio/releases/tag/v1.0.0"><strong>Releases</strong></a>
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <a href="https://github.com/Harshcodde/texpack-studio">
         <img src="assets/texpack_cover.png" alt="TexPack Studio" width="100%" />
       </a>
       <h3 align="center"><a href="https://github.com/Harshcodde/texpack-studio">TexPack Studio</a></h3>
-      <p><strong>1-Click PBR Texture Channel Packer &amp; Batch Resizer</strong></p>
+      <p><strong>1-Click PBR Texture Channel Packer</strong></p>
       <ul>
         <li><strong>100% standalone</strong> Windows <code>.exe</code> — zero Blender or Python needed</li>
-        <li>Auto-packs <strong>Unreal ORM</strong> (+ DirectX Normal flip), <strong>Godot ORM</strong> &amp; <strong>Unity Mask Map</strong></li>
+        <li>Auto-packs <strong>Unreal ORM</strong> (+ DX Normal flip), <strong>Godot ORM</strong> &amp; <strong>Unity Mask Map</strong></li>
         <li>Batch downscales &amp; converts 4K texture sets to PNG, WebP, JPG, or TGA</li>
       </ul>
       <p align="center">
-        <a href="https://harshcodde.itch.io/texpack-studio"><strong>Download on itch.io</strong></a> ·
-        <a href="https://github.com/Harshcodde/texpack-studio/releases/tag/v1.0.0"><strong>GitHub Releases</strong></a>
+        <a href="https://harshcodde.itch.io/texpack-studio"><strong>itch.io</strong></a> ·
+        <a href="https://github.com/Harshcodde/texpack-studio/releases/tag/v1.0.0"><strong>Releases</strong></a>
       </p>
     </td>
   </tr>
