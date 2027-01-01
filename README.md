@@ -5,7 +5,7 @@
 
   <br />
 
-  ### Free Standalone Windows Tools for 3D Artists & Game Developers + Game-Ready 2K PBR 3D Assets
+  ### Free Standalone Windows Tools for 3D Artists & Game Developers + 20 Game-Ready 2K PBR 3D Assets
 
   <p>
     <a href="https://harshcodde.itch.io/">
@@ -82,10 +82,34 @@
 
 ---
 
-## Free Game-Ready 2K PBR 3D Asset Packs
+## Free Game-Ready 2K PBR 3D Mega-Packs (20 Models · CC BY 4.0)
 
-All 3D models on my [**itch.io Storefront**](https://harshcodde.itch.io/) are **100% unbranded**, **CC BY 4.0**, real-world metric scale, bottom-center origin `(0, 0, 0)`, and ship with `.fbx`, `.glb` (embedded 2K PBR), `.blend`, and `2048×2048` PBR PNG maps:
+All 20 models across both packs on [**itch.io**](https://itch.io/c/8802825/harshcodde-free-3d-mega-packs-20-models-2k-pbr) are **100% unbranded**, **CC BY 4.0**, real-world metric scale, **0 n-gons**, clean floor/wall pivots, and include `.fbx`, `.glb` (embedded 2K PBR), `.blend`, and `2048×2048` PBR PNG maps:
 
-- **Warehouse & Industrial:** [20ft Shipping Container](https://harshcodde.itch.io/20ft-corrugated-steel-shipping-container-game-ready-3d-asset-2k-pbr) · [Animatable Warehouse Forklift](https://harshcodde.itch.io/compact-industrial-warehouse-forklift-game-ready-3d-asset-animatable-forks-2k-p) · [Modular Pallet Racking Unit](https://harshcodde.itch.io/modular-warehouse-pallet-racking-unit-single-bay-game-ready-3d-asset-2k-pbr) · [Euro Wooden Pallet](https://harshcodde.itch.io/heavy-duty-euro-wooden-shipping-pallet-game-ready-3d-asset-2k-pbr) · [Cardboard Boxes (Set of 3)](https://harshcodde.itch.io/corrugated-cardboard-shipping-boxes-set-of-3-game-ready-3d-asset-2k-pbr)
-- **Urban & Street:** [Traditional Street Lamp Post](https://harshcodde.itch.io/traditional-urban-street-lamp-post-game-ready-3d-asset-2k-pbr-emissive) · [Classic Urban Park Bench](https://harshcodde.itch.io/classic-urban-park-street-bench-game-ready-3d-asset-2k-pbr) · [Street Trash Can / Litter Bin](https://harshcodde.itch.io/outdoor-urban-metal-street-trash-can-litter-bin-game-ready-3d-asset-2k-pbr) · [Concrete Safety Bollard](https://harshcodde.itch.io/urban-concrete-safety-bollard-low-poly-game-ready-3d-asset-2k-pbr) · [Cast-Iron Manhole Cover](https://harshcodde.itch.io/cast-iron-street-manhole-cover-frame-low-poly-game-ready-3d-asset-2k-pbr)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://harshcodde.itch.io/industrial-warehouse-3d-pack">
+        <img src="assets/pack1_industrial_cover.png" alt="Industrial & Warehouse 3D Asset Pack (10 Models)" width="100%" />
+      </a>
+      <h3 align="center"><a href="https://harshcodde.itch.io/industrial-warehouse-3d-pack">Industrial &amp; Warehouse 3D Pack (10 Models)</a></h3>
+      <p>Shipping Container, Animatable Warehouse Forklift, Hydraulic Pallet Jack, Modular Pallet Racking, Euro Wooden Pallet, Cardboard Boxes (Set of 3), 55-Gal Steel Drum, 3m Chain-Link Fence, <strong>Animated HVAC Unit + Looping WAV Audio</strong> &amp; Hinged Electrical Breaker Box.</p>
+      <p align="center">
+        <a href="https://harshcodde.itch.io/industrial-warehouse-3d-pack"><strong>Free Download on itch.io →</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://harshcodde.itch.io/urban-city-street-3d-pack">
+        <img src="assets/pack2_urban_cover.png" alt="Urban & City Street 3D Asset Pack (10 Models)" width="100%" />
+      </a>
+      <h3 align="center"><a href="https://harshcodde.itch.io/urban-city-street-3d-pack">Urban &amp; City Street 3D Pack (10 Models)</a></h3>
+      <p><strong>Modern Steel Bus Stop Shelter (Glass + Emissive)</strong>, Traditional Street Lamp Post (Emissive), Alley Dumpster (Dual Hinged Lids), Urban Park Bench, Cast-Iron Fire Hydrant, Street Trash Can, 3m Jersey Barrier, Concrete Bollard, Manhole Cover &amp; Storm Drain Curb Grate.</p>
+      <p align="center">
+        <a href="https://harshcodde.itch.io/urban-city-street-3d-pack"><strong>Free Download on itch.io →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+- **Browse Both Packs Together:** [Harshcodde Free 3D Mega-Packs Collection (20 Models)](https://itch.io/c/8802825/harshcodde-free-3d-mega-packs-20-models-2k-pbr)
 - **3D Showcase Repos on GitHub:** [`mech-kitbash-3d-pack`](https://github.com/Harshcodde/mech-kitbash-3d-pack) · [`vintage-camera-3d-asset`](https://github.com/Harshcodde/vintage-camera-3d-asset)
