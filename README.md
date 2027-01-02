@@ -42,7 +42,7 @@
       </ul>
       <p align="center">
         <a href="https://harshcodde.itch.io/pixelsnap-studio"><strong>itch.io</strong></a> ·
-        <a href="https://github.com/Harshcodde/pixelsnap-studio/releases/tag/v1.0.0"><strong>Releases</strong></a>
+        <a href="https://github.com/Harshcodde/pixelsnap-studio/releases/tag/v1.1.0"><strong>Releases</strong></a>
       </p>
     </td>
     <td width="33%" valign="top">
